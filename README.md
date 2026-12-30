@@ -4,7 +4,7 @@ Static, responsive multi-page website using HTML, CSS, JavaScript, and jQuery.
 
 ## Personal information
 
-Edit the values at the top of `assets/js/profile.js` before publishing:
+Edit the values at the top of `profile.js` before publishing:
 
 - Full name: Monika N
 - Professional title: Computer Science Engineering Student
